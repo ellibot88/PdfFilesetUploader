@@ -1,0 +1,14 @@
+{
+  "name": "PDF Fileset Uploader",
+  "version": "1.0.0",
+  "fullpage": true,
+  "size": {
+    "width": 4,
+    "height": 4
+  },
+  "datasetsMapping": [],
+  "collectionsMapping": [],
+  "workflowMapping": [],
+  "packagesMapping": [],
+  "fileName": "manifest.json"
+}
